@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+.container {
+    max-width: 1125px;
+    margin: 0 auto;
+}
+
+.flexbox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav {
+    padding: 22px 0;
+    box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.nav__links {
+    display: flex;
+    gap: 50px;
+}
+
+.nav__links a {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1F2E35;
+    text-decoration: none;
+}
+
+.nav__icons {
+    display: flex;
+    gap: 25px;
+}
+
+.hero {
+    padding: 110px 0 160px;
+}
+
+.hero__left {
+    max-width: 545px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero__left h1 {
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 134%;
+}
+
+.hero__left h1 span {
+    color: #ee4248;
+}
+
+.hero__left p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 145%;
+    color: #30444e;
+}
+
+.base-btn {
+    margin-top: 24px;
+    padding: 12px 32px;
+    box-shadow: 1px 2px 4px 0px #00000040;
+    background: #EE4248;
+    border-radius: 4px;
+    border: 2px solid #EE4248;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 145%;
+    color: #ffffff;
+    transition: 0.5s ease-in-out;
+}
+
+.base-btn:hover {
+    background: transparent;
+    color: #EE4248;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 145%;
+    cursor: pointer;
+}
+
+.hero__right img{
+    width: 562px;
+    height: 381px;
+}n
